@@ -40,4 +40,5 @@ h1{font-size:clamp(2.8rem,6vw,4.5rem);margin-bottom:13px}
 .profile-milestones{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:23px;padding-top:18px;border-top:1px solid var(--line)}
 .profile-milestones div{font-size:.72rem;line-height:1.45;color:var(--muted)}
 .profile-milestones strong{display:block;margin-bottom:3px;color:var(--green);font-size:.83rem}.research-status{margin-top:22px;padding:15px 17px;background:#f0f3ed;border-left:2px solid var(--green)}.research-status p{margin:7px 0 8px;font-size:.82rem;line-height:1.6}.research-status a{font-size:.75rem;color:var(--green);text-underline-offset:3px}
+@media(min-width:651px){.control-hint,.touch-controls{display:none}}
 @media(max-width:650px){main{padding-top:33px}.game{padding:11px 8px 12px}.profile{grid-template-columns:1fr;margin:42px 5px 0}.profile-photo img{height:310px;min-height:310px;object-position:center 18%}.profile-copy{padding:25px 22px}.profile-milestones{grid-template-columns:repeat(2,1fr);gap:10px}.profile-milestones div{font-size:.68rem}}
