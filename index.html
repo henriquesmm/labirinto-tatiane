@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f0">
+<title>Labirinto da Ciência - Tatiana Sampaio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><span class="brand">Labirinto da Ciência</span></header>
+<main>
+<h1>Tatiana Sampaio</h1>
+<p class="intro">Bióloga, professora e pesquisadora da UFRJ. Atravesse o labirinto e descubra momentos da sua trajetória e da pesquisa desenvolvida por sua equipe.</p>
+<div class="diff-wrap" role="group" aria-label="Escolha a dificuldade"><span class="diff-label">Dificuldade</span><button class="diff" data-difficulty="easy" aria-pressed="false">Fácil</button><button class="diff" data-difficulty="normal" aria-pressed="true">Normal</button><button class="diff" data-difficulty="hard" aria-pressed="false">Difícil</button></div>
+<div class="progress-wrap"><span id="progressText">Etapa 1 de 3</span><span id="collectText">0 de 3 curiosidades</span></div>
+<div class="progress-track" role="progressbar" aria-label="Progresso" aria-valuemin="0" aria-valuemax="3" aria-valuenow="0"><div class="progress-fill" id="progressFill"></div></div>
+<section class="game" aria-label="Labirinto">
+<div class="game-head"><span class="status" id="status" aria-live="polite">Encontre a saída.</span></div>
+<div id="maze" class="maze" role="img" aria-label="Labirinto"></div>
+<div class="bottom-actions"><button class="text-button" id="restart">Recomeçar</button></div>
+</section>
+<section class="profile" aria-labelledby="profileTitle">
+<div class="profile-photo"><img src="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Tatiana_Sampaio_%E2%80%93_Aula_Magna_UFRJ_-_35_anos_do_SUS_e_seus_desafios.jpg/960px-Tatiana_Sampaio_%E2%80%93_Aula_Magna_UFRJ_-_35_anos_do_SUS_e_seus_desafios.jpg" alt="Tatiana Sampaio em uma aula magna na UFRJ" width="960" height="1174" loading="lazy"><span class="photo-caption">Tatiana Sampaio<small>Professora e pesquisadora · UFRJ</small></span></div>
+<div class="profile-copy">
+<div class="profile-kicker">Perfil</div>
+<h2 id="profileTitle">Uma trajetória dedicada à pesquisa</h2>
+<p>Formada em Ciências Biológicas pela UFRJ em 1986, Tatiana Sampaio concluiu o mestrado em 1990 e o doutorado em 1992. Depois de estágios de pós-doutorado nos Estados Unidos e na Alemanha, construiu sua carreira como professora e pesquisadora na universidade.</p>
+<p>Em 1998, Tatiana começou a investigar a laminina no Laboratório de Biologia da Matriz Extracelular da UFRJ. Em 2000, ela e Elisabete Freire publicaram um estudo mostrando que condições ácidas podem levar essa proteína a se auto-organizar em redes. Estudos posteriores investigaram como a estrutura da laminina influencia sinais associados ao crescimento dos prolongamentos dos neurônios.</p>
+<p>Anos depois, uma equipe da UFRJ estudou a polilaminina - forma polimerizada da laminina - em ratos com lesões medulares. Um estudo de 2010 relatou melhora da função motora nos animais tratados; esse resultado pré-clínico não comprova que o mesmo efeito ocorra em pessoas.</p>
+<div class="research-status"><div class="profile-kicker">Fase atual da pesquisa</div><p>Em janeiro de 2026, a Anvisa autorizou uma fase 1 para avaliar a segurança da polilaminina em cinco pacientes. Em atualização de 22 de outubro de 2026, informou que o ensaio ainda não havia começado. Essa etapa avalia segurança; não comprova eficácia como tratamento.</p></div>
+<div class="profile-milestones"><div><strong>1986-1992</strong>Formação acadêmica na UFRJ</div><div><strong>1998</strong>Início da investigação da laminina</div><div><strong>2000</strong>Estudo sobre a auto-organização da laminina</div><div><strong>2010</strong>Estudo pré-clínico em ratos</div></div>
+</div>
+</section>
+<footer id="referencias"><div class="source-list-wrap"><b class="source-title">Fontes</b><ul class="source-list"><li><a href="https://ppgbiofisica.biof.ufrj.br/institucional/equipe/docentes/tatiana-lobo-coelho-de-sampaio" target="_blank" rel="noreferrer">Perfil acadêmico · UFRJ</a></li><li><a href="https://redeminerva.pr2.ufrj.br/proteina-turbinada-regenera-as-funcoes-da-medula-espinhal/" target="_blank" rel="noreferrer">História da pesquisa · UFRJ</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/10625612/" target="_blank" rel="noreferrer">Estudo sobre laminina · JBC</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/12432074/" target="_blank" rel="noreferrer">Estudo sobre neuritogênese · PubMed</a></li><li><a href="https://pubmed.ncbi.nlm.nih.gov/20643907/" target="_blank" rel="noreferrer">Estudo pré-clínico em ratos · PubMed</a></li><li><a href="https://pantheon.ufrj.br/items/2643abcf-0886-4661-83eb-55f61a99371e/full" target="_blank" rel="noreferrer">Patente · Pantheon/UFRJ</a></li><li><a href="https://www1.folha.uol.com.br/equilibrio/2025/12/doze-liderancas-femininas-na-tecnologia-e-ciencia-sao-celebradas-no-premio-todas.shtml" target="_blank" rel="noreferrer">Prêmio Todas · Folha</a></li><li class="photo-credit">Foto: <a href="https://commons.wikimedia.org/wiki/File:Tatiana_Sampaio_%E2%80%93_Aula_Magna_UFRJ_-_35_anos_do_SUS_e_seus_desafios.jpg" target="_blank" rel="noreferrer">Falcão Alado · Wikimedia Commons</a>, recorte para o layout; <a href="https://creativecommons.org/licenses/by/2.0/br/deed.pt-br" target="_blank" rel="noreferrer">CC BY 2.0 Brasil</a>.</li></ul></div></footer>
+</main>
+<div class="modal-backdrop" id="factModal" hidden><section class="modal-card" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-describedby="modalFact" tabindex="-1"><div class="modal-kicker" id="modalKicker">Curiosidade 1 de 3</div><h2 id="modalTitle">Uma trajetória científica</h2><p id="modalFact"></p><div class="game-summary" id="gameSummary" hidden><div class="summary-stats"><div class="summary-stat"><strong id="summaryMoves">0</strong><small>movimentos</small></div><div class="summary-stat"><strong id="summaryFacts">0/9</strong><small>curiosidades encontradas</small></div></div><h3>Linha do tempo</h3><div class="timeline"><div class="timeline-item"><time>1986</time><span>Forma-se em Ciências Biológicas na UFRJ.</span></div><div class="timeline-item"><time>1992</time><span>Conclui o doutorado na UFRJ.</span></div><div class="timeline-item"><time>2000</time><span>Publica estudo sobre a auto-organização da laminina.</span></div><div class="timeline-item"><time>2002</time><span>Pesquisa como a estrutura da laminina influencia sinais ligados ao crescimento de neuritos.</span></div><div class="timeline-item"><time>2008</time><span>Patente da UFRJ registra uma invenção da qual Tatiana é inventora.</span></div><div class="timeline-item"><time>2010</time><span>Estudo com polilaminina relata resultados em ratos com lesões medulares experimentais.</span></div><div class="timeline-item"><time>2025</time><span>Recebe o Prêmio Todas na categoria Desenvolvimento e Pesquisa.</span></div><div class="timeline-item"><time>2026</time><span>Anvisa autoriza uma fase 1 para avaliar segurança; em outubro, informa que o estudo ainda não começou.</span></div></div></div><button class="primary" id="continueBtn">Continuar</button></section></div>
+<script src="script.js"></script>
+</body></html>
+
+
+
+
+
+
+
